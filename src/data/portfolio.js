@@ -1,86 +1,160 @@
 export const profile = {
-  name: "Your Name",
-  title: "DevOps & Cloud Engineer",
+  name: "Rishabh Deo",
+  title: "Cloud & Platform Engineer",
   tagline: "Automating infrastructure. Shipping reliability.",
-  bio: "I design and operate cloud-native infrastructure on Azure — from containerised workloads on Kubernetes to zero-downtime CI/CD pipelines and IaC-driven environments. I care about reproducibility, observability, and keeping toil low.",
+  bio: "I build and modernize cloud platforms through automation, Infrastructure as Code, and reliable deployment practices. My work includes large-scale migration initiatives, application deployment, cloud security, and platform engineering across both application and data workloads.",
   location: "Hyderabad, India",
-  email: "you@example.com",
-  github: "https://github.com/yourusername",
-  linkedin: "https://linkedin.com/in/yourusername",
+  email: "rishabhdeo7@gmail.com",
+  github: "https://github.com/RishabhDeo",
+  linkedin: "https://www.linkedin.com/in/rishabhdeo/",
 };
 
 export const skills = [
   {
     category: "Cloud",
     icon: "☁",
-    items: ["Azure (AKS, ACI, ACR)", "Azure DevOps", "Azure Monitor", "Azure Key Vault"],
+    items: [
+      "Microsoft Azure",
+      "Azure DevOps",
+      "Azure Monitor",
+      "Azure Key Vault",
+      "Azure App Services",
+      "Azure Function Apps",
+      "App Configuration",
+      "Managed Identity",
+      "Logic Apps",
+      "Virtual Machines"
+    ],
   },
   {
     category: "Containers & Orchestration",
     icon: "⎈",
-    items: ["Kubernetes", "Docker", "Helm", "Kustomize"],
+    items: [
+      "Docker",
+      "Docker Compose",
+      "Kubernetes (Basic)",
+      "AKS (Basic)"
+    ],
   },
   {
     category: "Infrastructure as Code",
     icon: "{}",
-    items: ["Terraform", "Bicep", "Ansible", "Azure Blueprints"],
+    items: [
+      "Bicep",
+      "ARM Templates",
+      "Terraform (Basic)",
+      "Resource Provisioning",
+      "Environment Replication"
+    ],
   },
   {
-    category: "CI/CD",
+    category: "Security & Networking",
+    icon: "🔒",
+    items: ["Azure Key Vault", "RBAC", "Private Endpoints", "VNet Integration", "Firewalls", "IP Restrictions", "Secure Configuration Management", "Private Endpoints", "VNet Integration", "Firewalls", "IP Restrictions", "DNS Zones"],
+  },
+  {
+    category: "Data Platforms",
+    icon: "🗄",
+    items: [
+      "Azure Databricks",
+      "Unity Catalog",
+      "Databricks Asset Bundles",
+      "Azure Data Factory",
+      "Integration Runtimes",
+      "Delta Lake",
+      "Azure SQL Database",
+      "Cosmos DB"
+    ],
+  },
+  {
+    category: "CI/CD & Version Control",
     icon: "⚡",
-    items: ["GitHub Actions", "Jenkins", "Azure Pipelines", "ArgoCD"],
+    items: ["GitHub Actions", "Azure Pipelines", "Git", "Azure Repos", "Branching Strategies", "Pull Requests", "Code Reviews"],
+  },
+  {
+    category: "Monitoring & Observability",
+    icon: "📊",
+    items: ["Azure Monitor", "Log Analytics", "KQL",  "Grafana", "Prometheus", "Alerts", "Dashboards", "Application Insights"],
   },
 ];
 
 export const projects = [
   {
     id: 1,
-    title: "AKS Multi-Tenant Platform",
+    title: "Azure Tenant Migration & Platform Consolidation",
     description:
-      "Designed and deployed a multi-tenant Kubernetes platform on AKS serving 12 product teams. Includes namespace isolation, RBAC, network policies, and centralised logging with Azure Monitor.",
-    tags: ["Azure", "Kubernetes", "Terraform", "Helm"],
-    highlights: ["99.95% uptime SLA", "12 tenants onboarded", "~40% infra cost reduction"],
-    github: "https://github.com/yourusername/aks-platform",
+      "Contributed to a large-scale migration initiative involving 150+ applications as part of an enterprise tenant split. Worked on infrastructure deployment, validation, template remediation, and application stabilization while minimizing downtime during cutover activities.",
+    tags: [
+      "Azure",
+      "Bicep",
+      "ARM Templates",
+      "Azure DevOps",
+      "Infrastructure Migration"
+    ],
+    highlights: [
+      "150+ applications migrated",
+      "Infrastructure recreation & validation",
+      "Legacy template remediation"
+    ],
   },
+
   {
     id: 2,
-    title: "GitOps Deployment Pipeline",
+    title: "Databricks Unity Catalog Modernization",
     description:
-      "Built a fully automated GitOps pipeline using GitHub Actions and ArgoCD. Pull requests trigger build, scan, test, and staged rollout to staging then production — with automatic rollback on failure.",
-    tags: ["GitHub Actions", "ArgoCD", "Docker", "Kubernetes"],
-    highlights: ["Deployment time: 8min → 90sec", "Zero manual approvals", "Auto-rollback on failure"],
-    github: "https://github.com/yourusername/gitops-pipeline",
+      "Worked on modernizing legacy data platforms by migrating workloads to Unity Catalog–based architectures. Contributed to repository standardization, deployment patterns using Databricks Asset Bundles, governance enablement, and migration of application-centric environments to a centralized platform model.",
+    tags: [
+      "Azure Databricks",
+      "Unity Catalog",
+      "Databricks Asset Bundles",
+      "Azure Data Factory"
+    ],
+    highlights: [
+      "Unity Catalog migration",
+      "Asset Bundle deployments",
+      "Repository standardization"
+    ],
   },
+
   {
     id: 3,
-    title: "Terraform Azure Landing Zone",
+    title: "Cloud Platform Standardization & Infrastructure Automation",
     description:
-      "Modular Terraform codebase implementing an Azure Landing Zone with hub-spoke networking, policy-as-code, budgets, and role assignments — fully repeatable across environments.",
-    tags: ["Terraform", "Azure", "IaC", "Azure Policy"],
-    highlights: ["6 environments provisioned", "Policy drift auto-remediated", "Module-based structure"],
-    github: "https://github.com/yourusername/azure-landing-zone",
+      "Worked on standardizing cloud infrastructure and deployment patterns across application and data platforms by implementing Infrastructure as Code, environment replication, secure networking configurations, and reusable deployment templates.",
+    tags: [
+      "Bicep",
+      "ARM Templates",
+      "Azure",
+      "Infrastructure as Code",
+      "Automation"
+    ],
+    highlights: [
+      "Reusable infrastructure templates",
+      "Environment standardization",
+      "Secure networking patterns"
+    ],
   },
 ];
 
 export const experience = [
   {
-    role: "Senior DevOps Engineer",
-    company: "Your Company",
-    period: "2022 – Present",
+    role: "Cloud Infrastructure Engineer II",
+    company: "Deloitte Consulting",
+    period: "2023 – Present",
     bullets: [
-      "Lead cloud architecture for Azure-hosted SaaS platform serving 50k+ users",
-      "Introduced Terraform modules adopted across 3 teams; reduced provisioning time by 60%",
-      "Established incident response runbooks and on-call rotations; MTTR improved by 45%",
-    ],
-  },
-  {
-    role: "Cloud Engineer",
-    company: "Previous Company",
-    period: "2020 – 2022",
-    bullets: [
-      "Migrated legacy VM workloads to containerised services on AKS",
-      "Built Jenkins-based CI/CD pipelines for 8 microservices",
-      "Automated cost reporting dashboards with Azure Cost Management APIs",
+      "Contributed to large-scale platform modernization initiatives, including migration of 150+ applications across Azure tenants and transition of legacy data platforms to Unity Catalog–based architectures.",
+      
+      "Designed and maintained CI/CD pipelines for application and data workloads, supporting controlled releases across Development, UAT, and Production environments while improving deployment consistency and reliability.",
+
+      "Worked on deployment workflows for Azure Web Apps, Function Apps, and Logic Apps, handling packaging, configuration management, versioning issues, and post-deployment validation.",
+
+      "Implemented Infrastructure as Code using Bicep and ARM templates while enforcing secure cloud configurations through private endpoints, DNS integration, firewall rules, IP restrictions, and public network access controls.",
+
+      "Worked on Databricks modernization efforts, including repository restructuring, deployment standardization using Databricks Asset Bundles, Unity Catalog governance adoption, and migration to centralized platform architectures.",
+
+      "Built deployment validation mechanisms using Docker-based database verification and SonarQube quality gates to improve release quality and reduce deployment issues.",
+
+      "Developed automation solutions using Azure Function Apps and Integration Runtimes for API-driven workflows, secure connectivity, hybrid data movement, and operational automation."
     ],
   },
 ];
